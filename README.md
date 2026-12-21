@@ -35,6 +35,8 @@ After each insertion, the heap contains exactly the processed meetings active at
 ## Complexity
 - Time: O(n log n), including sorting and heap operations.
 - Auxiliary space: O(n), including the copied array, sorting workspace and heap.
+- <img width="427" height="98" alt="image" src="https://github.com/user-attachments/assets/5c4f081b-f439-4936-bf29-248d9107beaf" />
+
 
 ## Repository structure
 ```text
